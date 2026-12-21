@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20 10:40 (北京时间)",
+  "updated_at": "2026-12-21 10:56 (北京时间)",
   "companies": [
     {
       "id": "bosch",
@@ -254,255 +254,135 @@
       "name": "英伟达 (NVIDIA)",
       "tag": "芯片 / AI",
       "career_home": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite",
-      "jobs": [
-        {
-          "title": "Technical Marketing Engineer, Robotics - China",
-          "location": "China, Shanghai",
-          "posted": "Posted 30+ Days Ago",
-          "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/Technical-Marketing-Engineer--Robotics--China_JR2023457"
-        },
-        {
-          "title": "NVIDIA 2027 New College Graduate: Software Engineering - China",
-          "location": "3 Locations",
-          "posted": "Posted 30+ Days Ago",
-          "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/NVIDIA-2027-New-College-Graduate--Software-Engineering---China_JR2024111"
-        },
-        {
-          "title": "NVIDIA 2027 New College Graduate: GPU Architecture Engineering - China",
-          "location": "3 Locations",
-          "posted": "Posted 30+ Days Ago",
-          "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/NVIDIA-2027-New-College-Graduate--GPU-Architecture-Engineering---China_JR2024108"
-        },
-        {
-          "title": "NVIDIA 2027 New College Graduate: Hardware ASIC Engineering - China",
-          "location": "China, Shanghai",
-          "posted": "Posted 30+ Days Ago",
-          "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/NVIDIA-2027-New-College-Graduate--Hardware-ASIC-Engineering---China_JR2024110"
-        },
-        {
-          "title": "NVIDIA 2027 New College Graduate: Autonomous Vehicles and Robotics - China",
-          "location": "3 Locations",
-          "posted": "Posted 30+ Days Ago",
-          "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/NVIDIA-2027-New-College-Graduate--Autonomous-Vehicles-and-Robotics---China_JR2024109"
-        },
-        {
-          "title": "NVIDIA 2027 New College Graduate: Deep Learning and High-Performance Computing Engineering - China",
-          "location": "3 Locations",
-          "posted": "Posted 30+ Days Ago",
-          "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/NVIDIA-2027-New-College-Graduate--Deep-Learning-and-High-Performance-Computing-Engineering---China_JR2024107"
-        },
-        {
-          "title": "Senior Solutions Architect, Networking and GPU System",
-          "location": "4 Locations",
-          "posted": "Posted 30+ Days Ago",
-          "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Remote/Senior-Solutions-Architect--Networking---GPU-System_JR2022712"
-        },
-        {
-          "title": "Developer Relations Manager - Al Algorithms, Benchmarks, OSS Datasets",
-          "location": "3 Locations",
-          "posted": "Posted 30+ Days Ago",
-          "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Beijing/Developer-Relations-Manager---Al-Algorithms--Benchmarks--OSS-Datasets_JR2019488"
-        },
-        {
-          "title": "Developer Relations Manager, cuOpt and Graph Optimization",
-          "location": "3 Locations",
-          "posted": "Posted 30+ Days Ago",
-          "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/Developer-Relations-Manager--cuOpt-and-Graph-Optimization_JR2019483"
-        },
-        {
-          "title": "Developer Technology Engineer – AI",
-          "location": "3 Locations",
-          "posted": "Posted 30+ Days Ago",
-          "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/Developer-Technology-Engineer---AI_JR2023452"
-        },
-        {
-          "title": "Senior Software Engineer- Networking and Virtualization",
-          "location": "3 Locations",
-          "posted": "Posted 30+ Days Ago",
-          "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/Senior-Software-Engineer--Networking-and-Virtualization_JR2023360-1"
-        },
-        {
-          "title": "Energy Solution Architect",
-          "location": "3 Locations",
-          "posted": "Posted 30+ Days Ago",
-          "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Beijing/Energy-Solution-Architect_JR2023910"
-        },
-        {
-          "title": "AI Developer Technology Engineering Intern - 2027",
-          "location": "3 Locations",
-          "posted": "Posted 30+ Days Ago",
-          "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shenzhen/AI-Developer-Technology-Engineering-Intern---2027_JR2024818"
-        },
-        {
-          "title": "Product Manager - Open Models",
-          "location": "3 Locations",
-          "posted": "Posted 24 Days Ago",
-          "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Beijing/Product-Manager---Open-Models_JR2023506"
-        },
-        {
-          "title": "AI Infrastructure and Frameworks Intern, Cosmos Lab - 2027",
-          "location": "3 Locations",
-          "posted": "Posted 30+ Days Ago",
-          "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Beijing/AI-Infrastructure-and-Frameworks-Intern--Cosmos-Lab---2027_JR2025559"
-        },
-        {
-          "title": "Senior Networking Solutions Architect - Spectrum-X",
-          "location": "3 Locations",
-          "posted": "Posted 30+ Days Ago",
-          "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Beijing/Senior-Networking-Solutions-Architect---Spectrum-X_JR2025922"
-        },
-        {
-          "title": "Developer Relations Manager – Enterprise AI",
-          "location": "3 Locations",
-          "posted": "Posted 30+ Days Ago",
-          "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Beijing/Developer-Relations-Manager---Enterprise-AI_JR2025918"
-        },
-        {
-          "title": "Software Engineering Intern, DLFW Comms - 2027",
-          "location": "3 Locations",
-          "posted": "Posted 30+ Days Ago",
-          "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/Software-Engineering-Intern--DLFW-Comms---2027_JR2025701"
-        },
-        {
-          "title": "Developer Relations Manager – CAE and CFD",
-          "location": "3 Locations",
-          "posted": "Posted 30+ Days Ago",
-          "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/Developer-Relations-Manager---CAE-and-CFD_JR2025728"
-        },
-        {
-          "title": "Developer Technology Engineer - New College Graduate 2027",
-          "location": "3 Locations",
-          "posted": "Posted 30+ Days Ago",
-          "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/Developer-Technology-Engineer---New-College-Graduate-2027_JR2023566"
-        },
-        {
-          "title": "CPU Performance Developer Technology Engineer",
-          "location": "3 Locations",
-          "posted": "Posted 30 Days Ago",
-          "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/CPU-Performance-Developer-Technology-Engineer_JR2030220-1"
-        },
-        {
-          "title": "Senior Software Engineer- Networking and Virtualization",
-          "location": "3 Locations",
-          "posted": "Posted 19 Days Ago",
-          "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/Senior-Software-Engineer--Networking-and-Virtualization_JR2029178"
-        },
-        {
-          "title": "Senior Software and System Architect",
-          "location": "3 Locations",
-          "posted": "Posted 30+ Days Ago",
-          "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/Senior-Software-and-System-Architect_JR1993413"
-        },
-        {
-          "title": "Senior Deep Learning Solution Architect",
-          "location": "2 Locations",
-          "posted": "Posted 17 Days Ago",
-          "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/Senior-Deep-Learning-Solution-Architect_JR2015694"
-        },
-        {
-          "title": "Networking Solution Test Engineer - AI IB and Ethernet Cluster Debugging",
-          "location": "2 Locations",
-          "posted": "Posted 30+ Days Ago",
-          "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/Networking-Solution-Test-Engineer---AI-IB-and-Ethernet-Cluster-Debugging_JR2015389"
-        },
-        {
-          "title": "Solutions Architect – Accelerated Computing Libraries TPM",
-          "location": "2 Locations",
-          "posted": "Posted 30+ Days Ago",
-          "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Beijing/Solution-Architect---Accelerated-Computing-Libraries_JR2015847"
-        },
-        {
-          "title": "Solution Architect ISV - Robotics",
-          "location": "2 Locations",
-          "posted": "Posted 30+ Days Ago",
-          "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shenzhen/Solution-Architect-ISV---Robotics_JR2018789"
-        },
-        {
-          "title": "Solution Architect - ISV for AI Infra",
-          "location": "2 Locations",
-          "posted": "Posted 22 Days Ago",
-          "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/Solution-Architect---ISV-for-AI-Infra_JR2019425-1"
-        },
-        {
-          "title": "Deep Learning Senior Engineer, End-To-End Autonomous Driving",
-          "location": "2 Locations",
-          "posted": "Posted 30+ Days Ago",
-          "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/Deep-Learning-Senior-Engineer--End-To-End-Autonomous-Driving_JR2019758"
-        },
-        {
-          "title": "Solution Architect, Jetson Platform Edge Computing",
-          "location": "2 Locations",
-          "posted": "Posted 30+ Days Ago",
-          "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Beijing/Solution-Architect--Jetson-Platform-Edge-Computing_JR2019692"
-        },
-        {
-          "title": "Deep Learning Compiler CI and Infrastructure Engineer",
-          "location": "2 Locations",
-          "posted": "Posted 30+ Days Ago",
-          "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/Deep-Learning-Compiler-CI-Infrastructure-Engineer_JR2020326"
-        },
-        {
-          "title": "Sales Operation Specialist",
-          "location": "2 Locations",
-          "posted": "Posted 30+ Days Ago",
-          "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/Sales-Analyst_JR2020063"
-        },
-        {
-          "title": "Solution Architect Manager - Intern Program",
-          "location": "2 Locations",
-          "posted": "Posted 30+ Days Ago",
-          "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Beijing/Solution-Architect-Manager---Intern-Program_JR2021277"
-        },
-        {
-          "title": "Senior Switch Software Architect",
-          "location": "2 Locations",
-          "posted": "Posted 30+ Days Ago",
-          "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Beijing/Senior-Switch-Software-Architect_JR2022202"
-        },
-        {
-          "title": "Senior Software Engineer - RDMA and Doca",
-          "location": "2 Locations",
-          "posted": "Posted 30+ Days Ago",
-          "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/Senior-Software-Engineer---RDMA-and-Doca_JR2023358-1"
-        },
-        {
-          "title": "Senior Data Infrastructure Engineer, AI Performance",
-          "location": "2 Locations",
-          "posted": "Posted 30+ Days Ago",
-          "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/Senior-Data-Infrastructure-Engineer--AI-Performance_JR2022970"
-        },
-        {
-          "title": "AI Developer Technology Engineer Intern, AI - 2027",
-          "location": "2 Locations",
-          "posted": "Posted 30+ Days Ago",
-          "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Beijing/AI-Developer-Technology-Engineer-Intern--AI---2027_JR2024002"
-        },
-        {
-          "title": "Manager, Solutions Architecture - Data Processing",
-          "location": "2 Locations",
-          "posted": "Posted 30+ Days Ago",
-          "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/Manager--Solutions-Architecture---Data-Processing_JR2022811-1"
-        },
-        {
-          "title": "Developer Technology Engineering Intern, AI - 2027",
-          "location": "2 Locations",
-          "posted": "Posted 30+ Days Ago",
-          "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Beijing/Developer-Technology-Engineering-Intern--AI---2027_JR2024258"
-        },
-        {
-          "title": "Senior Deep Learning Solution Architect",
-          "location": "2 Locations",
-          "posted": "Posted 30+ Days Ago",
-          "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Beijing/Senior-Deep-Learning-Solution-Architect_JR2024045"
-        }
-      ]
+      "jobs": []
     },
     {
       "id": "intel",
       "name": "英特尔 (Intel)",
       "tag": "芯片 / 系统软件",
       "career_home": "https://intel.wd1.myworkdayjobs.com/External",
-      "jobs": []
+      "jobs": [
+        {
+          "title": "Substrates Material Engineer",
+          "location": "Virtual China",
+          "posted": "Posted 16 Days Ago",
+          "url": "https://intel.wd1.myworkdayjobs.com/External/job/Virtual-China/Substrates-Material-Engineer_JR0288962"
+        },
+        {
+          "title": "Substrates Quality and Reliability Engineer",
+          "location": "Virtual China",
+          "posted": "Posted 13 Days Ago",
+          "url": "https://intel.wd1.myworkdayjobs.com/External/job/Virtual-China/Substrates-Quality-and-Reliability-Engineer_JR0289758"
+        },
+        {
+          "title": "Director, Government Affairs",
+          "location": "PRC, Chengdu",
+          "posted": "Posted 5 Days Ago",
+          "url": "https://intel.wd1.myworkdayjobs.com/External/job/PRC-Chengdu/Director--Government-Affairs_JR0289740-1"
+        },
+        {
+          "title": "Substrate Capacity Manager",
+          "location": "3 Locations",
+          "posted": "Posted 16 Days Ago",
+          "url": "https://intel.wd1.myworkdayjobs.com/External/job/PRC-Shanghai/Substrate-Capacity-Manager_JR0287757"
+        },
+        {
+          "title": "Environmental, Health and Safety Engineer",
+          "location": "2 Locations",
+          "posted": "Posted 16 Days Ago",
+          "url": "https://intel.wd1.myworkdayjobs.com/External/job/PRC-Beijing/Environmental--Health-and-Safety-Engineer_JR0288993"
+        },
+        {
+          "title": "AI intern",
+          "location": "PRC, Shenzhen",
+          "posted": "Posted 10 Days Ago",
+          "url": "https://intel.wd1.myworkdayjobs.com/External/job/PRC-Shenzhen/AI-intern_JR0289828"
+        },
+        {
+          "title": "Software Solutions Engineering Intern",
+          "location": "PRC, Beijing",
+          "posted": "Posted 10 Days Ago",
+          "url": "https://intel.wd1.myworkdayjobs.com/External/job/PRC-Beijing/Software-Solutions-Engineering-Intern_JR0289838"
+        },
+        {
+          "title": "Robotics Solution Manager",
+          "location": "3 Locations",
+          "posted": "Posted 16 Days Ago",
+          "url": "https://intel.wd1.myworkdayjobs.com/External/job/PRC-Shanghai/Robotics-Solution-Manager_JR0288057-1"
+        },
+        {
+          "title": "Robotics Solution Architect (Quadruped Robots)",
+          "location": "2 Locations",
+          "posted": "Posted 16 Days Ago",
+          "url": "https://intel.wd1.myworkdayjobs.com/External/job/PRC-Shanghai/Robotics-Solution-Architect--Quadruped-Robots-_JR0288982"
+        },
+        {
+          "title": "AI Software Engineer Intern",
+          "location": "PRC, Shanghai",
+          "posted": "Posted 12 Days Ago",
+          "url": "https://intel.wd1.myworkdayjobs.com/External/job/PRC-Shanghai/AI-Software-Engineer-Intern_JR0289837"
+        },
+        {
+          "title": "Physical AI Software Architect",
+          "location": "PRC, Shanghai",
+          "posted": "Posted 5 Days Ago",
+          "url": "https://intel.wd1.myworkdayjobs.com/External/job/PRC-Shanghai/Physical-AI-Software-Architect_JR0290051"
+        },
+        {
+          "title": "Power Optimization Engineer",
+          "location": "PRC, Shanghai",
+          "posted": "Posted 16 Days Ago",
+          "url": "https://intel.wd1.myworkdayjobs.com/External/job/PRC-Shanghai/Power-Optimization-Engineer_JR0289331"
+        },
+        {
+          "title": "Senior Physical AI Software Engineer",
+          "location": "PRC, Shanghai",
+          "posted": "Posted 5 Days Ago",
+          "url": "https://intel.wd1.myworkdayjobs.com/External/job/PRC-Shanghai/Senior-Physical-AI-Software-Engineer_JR0290050-1"
+        },
+        {
+          "title": "Physical AI Software Engineer",
+          "location": "PRC, Shanghai",
+          "posted": "Posted 5 Days Ago",
+          "url": "https://intel.wd1.myworkdayjobs.com/External/job/PRC-Shanghai/Physical-AI-Software-Engineer_JR0290045-1"
+        },
+        {
+          "title": "Physical AI Software Engineer",
+          "location": "PRC, Shanghai",
+          "posted": "Posted 5 Days Ago",
+          "url": "https://intel.wd1.myworkdayjobs.com/External/job/PRC-Shanghai/Physical-AI-Software-Engineer_JR0290049"
+        },
+        {
+          "title": "Senior Physical AI Software Engineer",
+          "location": "PRC, Shanghai",
+          "posted": "Posted 5 Days Ago",
+          "url": "https://intel.wd1.myworkdayjobs.com/External/job/PRC-Shanghai/Senior-Physical-AI-Software-Engineer_JR0290052-1"
+        },
+        {
+          "title": "Senior Physical AI Software Engineer",
+          "location": "PRC, Shanghai",
+          "posted": "Posted 5 Days Ago",
+          "url": "https://intel.wd1.myworkdayjobs.com/External/job/PRC-Shanghai/Senior-Physical-AI-Software-Engineer_JR0290047"
+        },
+        {
+          "title": "Senior Physical AI Software Engineer",
+          "location": "PRC, Shanghai",
+          "posted": "Posted 5 Days Ago",
+          "url": "https://intel.wd1.myworkdayjobs.com/External/job/PRC-Shanghai/Senior-Physical-AI-Software-Engineer_JR0290048"
+        },
+        {
+          "title": "Senior Physical AI Software Engineer",
+          "location": "PRC, Shanghai",
+          "posted": "Posted 5 Days Ago",
+          "url": "https://intel.wd1.myworkdayjobs.com/External/job/PRC-Shanghai/Senior-Physical-AI-Software-Engineer_JR0290053"
+        },
+        {
+          "title": "Platform Power Thermal Performance Engineer",
+          "location": "PRC, Shanghai",
+          "posted": "Posted 16 Days Ago",
+          "url": "https://intel.wd1.myworkdayjobs.com/External/job/PRC-Shanghai/Platform-Power-Thermal-Performance-Engineer_JR0286409"
+        }
+      ]
     },
     {
       "id": "qualcomm",
@@ -548,12 +428,6 @@
           "location": "Beijing, CHN",
           "posted": "December 18, 2026",
           "url": "https://www.amazon.jobs/en/jobs/10632955/account-manager-vendor-management-retail-business-services-rbs"
-        },
-        {
-          "title": "Finance Manager",
-          "location": "Beijing, CHN",
-          "posted": "December 17, 2026",
-          "url": "https://www.amazon.jobs/en/jobs/10631698/finance-manager"
         },
         {
           "title": "Sr Manager, GPM, Large Client Sales, Ads",
@@ -770,6 +644,12 @@
           "location": "Beijing, CHN",
           "posted": "December  9, 2026",
           "url": "https://www.amazon.jobs/en/jobs/10621752/business-analyst-intern-analytics-operations-and-programs"
+        },
+        {
+          "title": "Sr. Customer Success Manager, Selection , GSAM",
+          "location": "Shanghai, CHN",
+          "posted": "November 26, 2026",
+          "url": "https://www.amazon.jobs/en/jobs/10615166/sr-customer-success-manager-selection-gsam"
         }
       ]
     },
