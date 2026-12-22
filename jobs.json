@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21 10:56 (北京时间)",
+  "updated_at": "2026-12-22 12:41 (北京时间)",
   "companies": [
     {
       "id": "bosch",
@@ -7,6 +7,48 @@
       "tag": "工业自动化",
       "career_home": "https://jobs.smartrecruiters.com/BoschGroup?search=China",
       "jobs": [
+        {
+          "title": "TMS Software Engineer_ITK",
+          "location": "Wuxi, cn",
+          "posted": "2026-12-22",
+          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168428047"
+        },
+        {
+          "title": "电力电子产品机械设计工程师_BCSC",
+          "location": "Wuxi, cn",
+          "posted": "2026-12-22",
+          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168415408"
+        },
+        {
+          "title": "客户物料计划/Customer Logistics Planner_PT",
+          "location": "Hangzhou, cn",
+          "posted": "2026-12-21",
+          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168188784"
+        },
+        {
+          "title": "Preventive Quality Management for LE Products_PS",
+          "location": "Wuxi, cn",
+          "posted": "2026-12-21",
+          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168184919"
+        },
+        {
+          "title": "销售控制专员",
+          "location": "Changsha, cn",
+          "posted": "2026-12-21",
+          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168181262"
+        },
+        {
+          "title": "Customer Planner_MA",
+          "location": "Nanjing, cn",
+          "posted": "2026-12-21",
+          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168156246"
+        },
+        {
+          "title": "EOL Test Engineer for PE Products_PS_RBCW",
+          "location": "Wuxi, cn",
+          "posted": "2026-12-21",
+          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168148035"
+        },
         {
           "title": "Process Manager_ME",
           "location": "Changzhou, cn",
@@ -204,48 +246,6 @@
           "location": "Wuxi, cn",
           "posted": "2026-12-16",
           "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167353499"
-        },
-        {
-          "title": "Pflichtpraktikum FEM Simulation elektrischer Antriebe",
-          "location": "Bühl, de",
-          "posted": "2026-12-15",
-          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167240879"
-        },
-        {
-          "title": "JMP-AI Security Engineer（XC）",
-          "location": "Su Zhou Shi, cn",
-          "posted": "2026-12-15",
-          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167160895"
-        },
-        {
-          "title": "JMP-Human Resource Business Partner (C)",
-          "location": "Shanghai, cn",
-          "posted": "2026-12-15",
-          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167153969"
-        },
-        {
-          "title": "JMP-Strategic Project Manager（HC）",
-          "location": "Chang Ning Qu, cn",
-          "posted": "2026-12-15",
-          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167139475"
-        },
-        {
-          "title": "智驾与座舱技术BD及生态合作专家",
-          "location": "Shanghai, cn",
-          "posted": "2026-12-15",
-          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167122159"
-        },
-        {
-          "title": "机械设计工程师_ME",
-          "location": "Suzhou, cn",
-          "posted": "2026-12-15",
-          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167092009"
-        },
-        {
-          "title": "全栈开发工程师 (.net)_BCI",
-          "location": "Suzhou, cn",
-          "posted": "2026-12-15",
-          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167091469"
         }
       ]
     },
@@ -261,128 +261,7 @@
       "name": "英特尔 (Intel)",
       "tag": "芯片 / 系统软件",
       "career_home": "https://intel.wd1.myworkdayjobs.com/External",
-      "jobs": [
-        {
-          "title": "Substrates Material Engineer",
-          "location": "Virtual China",
-          "posted": "Posted 16 Days Ago",
-          "url": "https://intel.wd1.myworkdayjobs.com/External/job/Virtual-China/Substrates-Material-Engineer_JR0288962"
-        },
-        {
-          "title": "Substrates Quality and Reliability Engineer",
-          "location": "Virtual China",
-          "posted": "Posted 13 Days Ago",
-          "url": "https://intel.wd1.myworkdayjobs.com/External/job/Virtual-China/Substrates-Quality-and-Reliability-Engineer_JR0289758"
-        },
-        {
-          "title": "Director, Government Affairs",
-          "location": "PRC, Chengdu",
-          "posted": "Posted 5 Days Ago",
-          "url": "https://intel.wd1.myworkdayjobs.com/External/job/PRC-Chengdu/Director--Government-Affairs_JR0289740-1"
-        },
-        {
-          "title": "Substrate Capacity Manager",
-          "location": "3 Locations",
-          "posted": "Posted 16 Days Ago",
-          "url": "https://intel.wd1.myworkdayjobs.com/External/job/PRC-Shanghai/Substrate-Capacity-Manager_JR0287757"
-        },
-        {
-          "title": "Environmental, Health and Safety Engineer",
-          "location": "2 Locations",
-          "posted": "Posted 16 Days Ago",
-          "url": "https://intel.wd1.myworkdayjobs.com/External/job/PRC-Beijing/Environmental--Health-and-Safety-Engineer_JR0288993"
-        },
-        {
-          "title": "AI intern",
-          "location": "PRC, Shenzhen",
-          "posted": "Posted 10 Days Ago",
-          "url": "https://intel.wd1.myworkdayjobs.com/External/job/PRC-Shenzhen/AI-intern_JR0289828"
-        },
-        {
-          "title": "Software Solutions Engineering Intern",
-          "location": "PRC, Beijing",
-          "posted": "Posted 10 Days Ago",
-          "url": "https://intel.wd1.myworkdayjobs.com/External/job/PRC-Beijing/Software-Solutions-Engineering-Intern_JR0289838"
-        },
-        {
-          "title": "Robotics Solution Manager",
-          "location": "3 Locations",
-          "posted": "Posted 16 Days Ago",
-          "url": "https://intel.wd1.myworkdayjobs.com/External/job/PRC-Shanghai/Robotics-Solution-Manager_JR0288057-1"
-        },
-        {
-          "title": "Robotics Solution Architect (Quadruped Robots)",
-          "location": "2 Locations",
-          "posted": "Posted 16 Days Ago",
-          "url": "https://intel.wd1.myworkdayjobs.com/External/job/PRC-Shanghai/Robotics-Solution-Architect--Quadruped-Robots-_JR0288982"
-        },
-        {
-          "title": "AI Software Engineer Intern",
-          "location": "PRC, Shanghai",
-          "posted": "Posted 12 Days Ago",
-          "url": "https://intel.wd1.myworkdayjobs.com/External/job/PRC-Shanghai/AI-Software-Engineer-Intern_JR0289837"
-        },
-        {
-          "title": "Physical AI Software Architect",
-          "location": "PRC, Shanghai",
-          "posted": "Posted 5 Days Ago",
-          "url": "https://intel.wd1.myworkdayjobs.com/External/job/PRC-Shanghai/Physical-AI-Software-Architect_JR0290051"
-        },
-        {
-          "title": "Power Optimization Engineer",
-          "location": "PRC, Shanghai",
-          "posted": "Posted 16 Days Ago",
-          "url": "https://intel.wd1.myworkdayjobs.com/External/job/PRC-Shanghai/Power-Optimization-Engineer_JR0289331"
-        },
-        {
-          "title": "Senior Physical AI Software Engineer",
-          "location": "PRC, Shanghai",
-          "posted": "Posted 5 Days Ago",
-          "url": "https://intel.wd1.myworkdayjobs.com/External/job/PRC-Shanghai/Senior-Physical-AI-Software-Engineer_JR0290050-1"
-        },
-        {
-          "title": "Physical AI Software Engineer",
-          "location": "PRC, Shanghai",
-          "posted": "Posted 5 Days Ago",
-          "url": "https://intel.wd1.myworkdayjobs.com/External/job/PRC-Shanghai/Physical-AI-Software-Engineer_JR0290045-1"
-        },
-        {
-          "title": "Physical AI Software Engineer",
-          "location": "PRC, Shanghai",
-          "posted": "Posted 5 Days Ago",
-          "url": "https://intel.wd1.myworkdayjobs.com/External/job/PRC-Shanghai/Physical-AI-Software-Engineer_JR0290049"
-        },
-        {
-          "title": "Senior Physical AI Software Engineer",
-          "location": "PRC, Shanghai",
-          "posted": "Posted 5 Days Ago",
-          "url": "https://intel.wd1.myworkdayjobs.com/External/job/PRC-Shanghai/Senior-Physical-AI-Software-Engineer_JR0290052-1"
-        },
-        {
-          "title": "Senior Physical AI Software Engineer",
-          "location": "PRC, Shanghai",
-          "posted": "Posted 5 Days Ago",
-          "url": "https://intel.wd1.myworkdayjobs.com/External/job/PRC-Shanghai/Senior-Physical-AI-Software-Engineer_JR0290047"
-        },
-        {
-          "title": "Senior Physical AI Software Engineer",
-          "location": "PRC, Shanghai",
-          "posted": "Posted 5 Days Ago",
-          "url": "https://intel.wd1.myworkdayjobs.com/External/job/PRC-Shanghai/Senior-Physical-AI-Software-Engineer_JR0290048"
-        },
-        {
-          "title": "Senior Physical AI Software Engineer",
-          "location": "PRC, Shanghai",
-          "posted": "Posted 5 Days Ago",
-          "url": "https://intel.wd1.myworkdayjobs.com/External/job/PRC-Shanghai/Senior-Physical-AI-Software-Engineer_JR0290053"
-        },
-        {
-          "title": "Platform Power Thermal Performance Engineer",
-          "location": "PRC, Shanghai",
-          "posted": "Posted 16 Days Ago",
-          "url": "https://intel.wd1.myworkdayjobs.com/External/job/PRC-Shanghai/Platform-Power-Thermal-Performance-Engineer_JR0286409"
-        }
-      ]
+      "jobs": []
     },
     {
       "id": "qualcomm",
@@ -430,6 +309,12 @@
           "url": "https://www.amazon.jobs/en/jobs/10632955/account-manager-vendor-management-retail-business-services-rbs"
         },
         {
+          "title": "Corporate Counsel, Global Trade ",
+          "location": "Beijing, CHN",
+          "posted": "December 21, 2026",
+          "url": "https://www.amazon.jobs/en/jobs/10634230/corporate-counsel-global-trade"
+        },
+        {
           "title": "Sr Manager, GPM, Large Client Sales, Ads",
           "location": "Shanghai, CHN",
           "posted": "December 16, 2026",
@@ -440,6 +325,12 @@
           "location": "Dalian, CHN",
           "posted": "December 14, 2026",
           "url": "https://www.amazon.jobs/en/jobs/10627759/transportation-specialist-transportation-noc-outbound"
+        },
+        {
+          "title": "Manager, Global Origin Ops",
+          "location": "Shanghai, CHN",
+          "posted": "December 22, 2026",
+          "url": "https://www.amazon.jobs/en/jobs/10634937/manager-global-origin-ops"
         },
         {
           "title": "成都—日语客服代表",
@@ -464,6 +355,12 @@
           "location": "Beijing, CHN",
           "posted": "December 15, 2026",
           "url": "https://www.amazon.jobs/en/jobs/10630321/senior-supply-chain-manager"
+        },
+        {
+          "title": "Program Manager - MCF Seller Assist Specialist, Amazon Multi-Channel Commerce & Fulfillment (MCCF) ",
+          "location": "Chengdu, CHN",
+          "posted": "December 21, 2026",
+          "url": "https://www.amazon.jobs/en/jobs/10634013/program-manager-mcf-seller-assist-specialist-amazon-multi-channel-commerce-fulfillment-mccf"
         },
         {
           "title": "Program Manager, Global Logistics",
@@ -494,6 +391,12 @@
           "location": "Shanghai, CHN",
           "posted": "December  7, 2026",
           "url": "https://www.amazon.jobs/en/jobs/10621714/software-development-engineer-intern-2027-shanghai"
+        },
+        {
+          "title": "Sr. Customer Success Manager, BD, MKT",
+          "location": "Shanghai, CHN",
+          "posted": "December 21, 2026",
+          "url": "https://www.amazon.jobs/en/jobs/10634106/sr-customer-success-manager-bd-mkt"
         },
         {
           "title": "Senior Product Manager - AI, WWGS EM Central Ops",
@@ -586,6 +489,12 @@
           "url": "https://www.amazon.jobs/en/jobs/10620792/senior-seller-consultant-target-seller-recruitment-na-ssg-tsr-na"
         },
         {
+          "title": "Marketing Intern",
+          "location": "Shanghai, CHN",
+          "posted": "December 21, 2026",
+          "url": "https://www.amazon.jobs/en/jobs/10634787/marketing-intern"
+        },
+        {
           "title": "Senior Customer Success Manager, SSG GfD",
           "location": "Shanghai, CHN",
           "posted": "December  3, 2026",
@@ -620,36 +529,6 @@
           "location": "Beijing, CHN",
           "posted": "December  8, 2026",
           "url": "https://www.amazon.jobs/en/jobs/10622918/program-manager-row-trans-execute"
-        },
-        {
-          "title": "Ecommerce Operations Manager, APB Global Sourcing Business Management Service",
-          "location": "Shenzhen, CHN",
-          "posted": "December  8, 2026",
-          "url": "https://www.amazon.jobs/en/jobs/10623762/ecommerce-operations-manager-apb-global-sourcing-business-management-service"
-        },
-        {
-          "title": "Supply Chain Manager, APB Global Sourcing Origin Supply Chain",
-          "location": "Shenzhen, CHN",
-          "posted": "December  8, 2026",
-          "url": "https://www.amazon.jobs/en/jobs/10623761/supply-chain-manager-apb-global-sourcing-origin-supply-chain"
-        },
-        {
-          "title": "Senior Strategic BD Manager, Target Seller Recruitment",
-          "location": "Shanghai, CHN",
-          "posted": "December  1, 2026",
-          "url": "https://www.amazon.jobs/en/jobs/10617399/senior-strategic-bd-manager-target-seller-recruitment"
-        },
-        {
-          "title": "Business Analyst Intern, Analytics Operations and Programs",
-          "location": "Beijing, CHN",
-          "posted": "December  9, 2026",
-          "url": "https://www.amazon.jobs/en/jobs/10621752/business-analyst-intern-analytics-operations-and-programs"
-        },
-        {
-          "title": "Sr. Customer Success Manager, Selection , GSAM",
-          "location": "Shanghai, CHN",
-          "posted": "November 26, 2026",
-          "url": "https://www.amazon.jobs/en/jobs/10615166/sr-customer-success-manager-selection-gsam"
         }
       ]
     },
