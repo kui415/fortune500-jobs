@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22 12:41 (北京时间)",
+  "updated_at": "2026-12-23 11:53 (北京时间)",
   "companies": [
     {
       "id": "bosch",
@@ -7,6 +7,66 @@
       "tag": "工业自动化",
       "career_home": "https://jobs.smartrecruiters.com/BoschGroup?search=China",
       "jobs": [
+        {
+          "title": "Regional Sales_MA",
+          "location": "Xian, cn",
+          "posted": "2026-12-23",
+          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168677099"
+        },
+        {
+          "title": "测试环境支持工程师_BCSC",
+          "location": "Nanjing, cn",
+          "posted": "2026-12-23",
+          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168673352"
+        },
+        {
+          "title": "Enterprise Service Management Developer (AI Applications)_GS",
+          "location": "Suzhou, cn",
+          "posted": "2026-12-23",
+          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168660021"
+        },
+        {
+          "title": "EMC development engineer_EM",
+          "location": "Suzhou, cn",
+          "posted": "2026-12-22",
+          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168481149"
+        },
+        {
+          "title": "BMS Algorithm Engineer",
+          "location": "Wuxi, cn",
+          "posted": "2026-12-22",
+          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168477936"
+        },
+        {
+          "title": "Customer Logistics Planner_AC_PT",
+          "location": "Hangzhou, cn",
+          "posted": "2026-12-22",
+          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168470923"
+        },
+        {
+          "title": "传感器数据融合算法工程师-XC",
+          "location": "Suzhou, cn",
+          "posted": "2026-12-22",
+          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168471169"
+        },
+        {
+          "title": "供应商质量管理(前期质量和放行)_ M",
+          "location": "Suzhou, cn",
+          "posted": "2026-12-22",
+          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168458770"
+        },
+        {
+          "title": "市场经理_MA",
+          "location": "Beijing, cn",
+          "posted": "2026-12-22",
+          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168456469"
+        },
+        {
+          "title": "供应商质量管理(前期质量和放行)_ M",
+          "location": "Shanghai, cn",
+          "posted": "2026-12-22",
+          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168454729"
+        },
         {
           "title": "TMS Software Engineer_ITK",
           "location": "Wuxi, cn",
@@ -186,66 +246,6 @@
           "location": "Hangzhou, cn",
           "posted": "2026-12-16",
           "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167370064"
-        },
-        {
-          "title": "Global Category Buyer (Silicon Carbide)_ ME",
-          "location": "Shanghai, cn",
-          "posted": "2026-12-16",
-          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167366299"
-        },
-        {
-          "title": "Senior Manager for Operation_ RBLC",
-          "location": "Shanghai, cn",
-          "posted": "2026-12-16",
-          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167364359"
-        },
-        {
-          "title": "Team leader for M/PUR92",
-          "location": "Shanghai, cn",
-          "posted": "2026-12-16",
-          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167357251"
-        },
-        {
-          "title": "JMP-Key Account Management (PS)",
-          "location": "Wu Xi Shi, cn",
-          "posted": "2026-12-16",
-          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167356209"
-        },
-        {
-          "title": " Agentic Robotics Scientist (LLM-Driven Robot Agents)_CR",
-          "location": "Shanghai, cn",
-          "posted": "2026-12-16",
-          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167355499"
-        },
-        {
-          "title": " Robotics Deployment Scientist (Post-Training / Model Adaptation)_CR",
-          "location": "Shanghai, cn",
-          "posted": "2026-12-16",
-          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167355239"
-        },
-        {
-          "title": "Research Scientist (Tactile Sensor & Multi-sensor fusion)_CR",
-          "location": "Shanghai, cn",
-          "posted": "2026-12-16",
-          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167354214"
-        },
-        {
-          "title": "Power Electronic Mechanical Design Engineer_PS_RBCW",
-          "location": "Wuxi, cn",
-          "posted": "2026-12-16",
-          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167354069"
-        },
-        {
-          "title": "AI4Science Research Scientist_CR",
-          "location": "Shanghai, cn",
-          "posted": "2026-12-16",
-          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167353539"
-        },
-        {
-          "title": "Technical Project Manager for CVE_PS_RBCW",
-          "location": "Wuxi, cn",
-          "posted": "2026-12-16",
-          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167353499"
         }
       ]
     },
@@ -315,6 +315,12 @@
           "url": "https://www.amazon.jobs/en/jobs/10634230/corporate-counsel-global-trade"
         },
         {
+          "title": "Sr. Vendor Consultant, RBS",
+          "location": "Beijing, CHN",
+          "posted": "December 22, 2026",
+          "url": "https://www.amazon.jobs/en/jobs/10635012/sr-vendor-consultant-rbs"
+        },
+        {
           "title": "Sr Manager, GPM, Large Client Sales, Ads",
           "location": "Shanghai, CHN",
           "posted": "December 16, 2026",
@@ -364,6 +370,12 @@
         },
         {
           "title": "Program Manager, Global Logistics",
+          "location": "Chengdu, CHN",
+          "posted": "December 23, 2026",
+          "url": "https://www.amazon.jobs/en/jobs/10636279/program-manager-global-logistics"
+        },
+        {
+          "title": "Program Manager, Global Logistics",
           "location": "Shanghai, CHN",
           "posted": "December 18, 2026",
           "url": "https://www.amazon.jobs/en/jobs/10633127/program-manager-global-logistics"
@@ -373,6 +385,12 @@
           "location": "Shenzhen, CHN",
           "posted": "December 15, 2026",
           "url": "https://www.amazon.jobs/en/jobs/10629101/materials-manager-devices-supply-chain-logistics"
+        },
+        {
+          "title": "Principal Product Manager",
+          "location": "Shanghai, CHN",
+          "posted": "December 23, 2026",
+          "url": "https://www.amazon.jobs/en/jobs/10636269/principal-product-manager"
         },
         {
           "title": "Software Development Engineer Intern - 2027, Shenzhen",
@@ -511,24 +529,6 @@
           "location": "Shanghai, CHN",
           "posted": "December 10, 2026",
           "url": "https://www.amazon.jobs/en/jobs/10625449/sr-product-manager-seller-experience"
-        },
-        {
-          "title": "Sr. Product Manager, Brand Success & Ads",
-          "location": "Shanghai, CHN",
-          "posted": "November 30, 2026",
-          "url": "https://www.amazon.jobs/en/jobs/10616237/sr-product-manager-brand-success-ads"
-        },
-        {
-          "title": "Senior Biz Development Manager, Biz Development, East",
-          "location": "Ningbo, CHN",
-          "posted": "December  1, 2026",
-          "url": "https://www.amazon.jobs/en/jobs/10617552/senior-biz-development-manager-biz-development-east"
-        },
-        {
-          "title": "Program Manager, ROW Trans Execute",
-          "location": "Beijing, CHN",
-          "posted": "December  8, 2026",
-          "url": "https://www.amazon.jobs/en/jobs/10622918/program-manager-row-trans-execute"
         }
       ]
     },
