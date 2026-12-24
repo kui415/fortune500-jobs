@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 11:53 (北京时间)",
+  "updated_at": "2026-12-24 11:56 (北京时间)",
   "companies": [
     {
       "id": "bosch",
@@ -7,6 +7,24 @@
       "tag": "工业自动化",
       "career_home": "https://jobs.smartrecruiters.com/BoschGroup?search=China",
       "jobs": [
+        {
+          "title": "中国区电子工程开发总监-ME",
+          "location": "Suzhou, cn",
+          "posted": "2026-12-24",
+          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168852739"
+        },
+        {
+          "title": "Project purchasing Engineer_PPS",
+          "location": "Chongqing, cn",
+          "posted": "2026-12-24",
+          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168851189"
+        },
+        {
+          "title": "AI Creative & UI Designer_BD",
+          "location": "Shanghai, cn",
+          "posted": "2026-12-24",
+          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168840149"
+        },
         {
           "title": "Regional Sales_MA",
           "location": "Xian, cn",
@@ -68,12 +86,6 @@
           "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168454729"
         },
         {
-          "title": "TMS Software Engineer_ITK",
-          "location": "Wuxi, cn",
-          "posted": "2026-12-22",
-          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168428047"
-        },
-        {
           "title": "电力电子产品机械设计工程师_BCSC",
           "location": "Wuxi, cn",
           "posted": "2026-12-22",
@@ -102,12 +114,6 @@
           "location": "Nanjing, cn",
           "posted": "2026-12-21",
           "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168156246"
-        },
-        {
-          "title": "EOL Test Engineer for PE Products_PS_RBCW",
-          "location": "Wuxi, cn",
-          "posted": "2026-12-21",
-          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168148035"
         },
         {
           "title": "Process Manager_ME",
@@ -240,12 +246,6 @@
           "location": "Hangzhou, cn",
           "posted": "2026-12-16",
           "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167370484"
-        },
-        {
-          "title": "硬件工程师_PT",
-          "location": "Hangzhou, cn",
-          "posted": "2026-12-16",
-          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167370064"
         }
       ]
     },
@@ -291,10 +291,10 @@
       "career_home": "https://www.amazon.jobs/en/locations/china",
       "jobs": [
         {
-          "title": "Seller Consultant, CN2MX",
-          "location": "Shanghai, CHN",
-          "posted": "December 18, 2026",
-          "url": "https://www.amazon.jobs/en/jobs/10633088/seller-consultant-cn2mx"
+          "title": "Software Dev Engineer Intern - Devices Team Shenzhen, Failure Analysis Team",
+          "location": "Shenzhen, CHN",
+          "posted": "December 23, 2026",
+          "url": "https://www.amazon.jobs/en/jobs/10636370/software-dev-engineer-intern-devices-team-shenzhen-failure-analysis-team"
         },
         {
           "title": "Product Design Engineer",
@@ -337,6 +337,12 @@
           "location": "Shanghai, CHN",
           "posted": "December 22, 2026",
           "url": "https://www.amazon.jobs/en/jobs/10634937/manager-global-origin-ops"
+        },
+        {
+          "title": "Sr. Marketing Manager, Amazon Ads Marketing",
+          "location": "Shanghai, CHN",
+          "posted": "December 23, 2026",
+          "url": "https://www.amazon.jobs/en/jobs/10635226/sr-marketing-manager-amazon-ads-marketing"
         },
         {
           "title": "成都—日语客服代表",
@@ -517,12 +523,6 @@
           "location": "Shanghai, CHN",
           "posted": "December  3, 2026",
           "url": "https://www.amazon.jobs/en/jobs/10619768/senior-customer-success-manager-ssg-gfd"
-        },
-        {
-          "title": "Sr. Associate-Quality Analyst JP (1 Year Contract), Global Solutions and Risk Compliance (GSRC)",
-          "location": "Dalian, CHN",
-          "posted": "December  9, 2026",
-          "url": "https://www.amazon.jobs/en/jobs/10624240/sr-associate-quality-analyst-jp-1-year-contract-global-solutions-and-risk-compliance-gsrc"
         },
         {
           "title": "Sr. Product Manager, Seller Experience",
