@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29 13:08 (北京时间)",
+  "updated_at": "2026-12-30 11:58 (北京时间)",
   "companies": [
     {
       "id": "bosch",
@@ -8,244 +8,244 @@
       "career_home": "https://jobs.smartrecruiters.com/BoschGroup?search=China",
       "jobs": [
         {
-          "title": "数据交付项目经理_BCSC",
-          "location": "Wuxi, cn",
-          "posted": "2026-12-29",
-          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169187119"
+          "title": "Project Manager（OBC&DCDC）项目经理（OBC&DCDC）_EM",
+          "location": "Shanghai, cn",
+          "posted": "2026-12-30",
+          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169353829"
         },
         {
-          "title": "电磁设计及仿真工程师/Electromagnetic Design & Simulation Engineer_EM",
+          "title": "CN_Blank_Job_Description",
+          "location": "suzhou, cn",
+          "posted": "2026-12-30",
+          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169353779"
+        },
+        {
+          "title": "嵌入式电子工程师_PT",
+          "location": "Hangzhou, cn",
+          "posted": "2026-12-30",
+          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169353749"
+        },
+        {
+          "title": "自动化工程师_PT",
+          "location": "Hangzhou, cn",
+          "posted": "2026-12-30",
+          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169353579"
+        },
+        {
+          "title": "Lead Engineer – Engineering Process, Methods & Toolchain配置管理工程师_EM",
+          "location": "Shanghai, cn",
+          "posted": "2026-12-30",
+          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169353249"
+        },
+        {
+          "title": "预测算法专家_XC",
+          "location": "Shanghai, cn",
+          "posted": "2026-12-30",
+          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169353168"
+        },
+        {
+          "title": "Commutation Cell Design&Intergration Engineer（Inverter）逆变器功率单元电容集成工程师_EM",
+          "location": "Suzhou, cn",
+          "posted": "2026-12-30",
+          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169353099"
+        },
+        {
+          "title": "项目采购工程师（热管理零部件）/Purchasing Project Engineer_M",
+          "location": "Changsha, cn",
+          "posted": "2026-12-30",
+          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169352480"
+        },
+        {
+          "title": "端到端AI Planner_XC",
+          "location": "Shanghai, cn",
+          "posted": "2026-12-30",
+          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169352545"
+        },
+        {
+          "title": "大客户销售（智驾座舱）_XC",
+          "location": "Shanghai, cn",
+          "posted": "2026-12-30",
+          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169352548"
+        },
+        {
+          "title": "ADAS车载通讯专家_XC",
+          "location": "Suzhou, cn",
+          "posted": "2026-12-30",
+          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169351944"
+        },
+        {
+          "title": "Senior Mechanical Design Engineer（Inverter）资深机械设计工程师（逆变器）_EM",
+          "location": "Suzhou, cn",
+          "posted": "2026-12-30",
+          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169352379"
+        },
+        {
+          "title": "ADAS功能软件专家 _XC",
+          "location": "Suzhou, cn",
+          "posted": "2026-12-30",
+          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169352098"
+        },
+        {
+          "title": "Lead Mechanical Engineer（OBC&DC/DC） 机械主管工程师（OBC&DC/DC）_EM",
+          "location": "Suzhou, cn",
+          "posted": "2026-12-30",
+          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169351989"
+        },
+        {
+          "title": "Senior Hardware Engineer（Low-Voltage）资深车载电源模块电路工程师_EM",
+          "location": "Suzhou, cn",
+          "posted": "2026-12-30",
+          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169351849"
+        },
+        {
+          "title": "轨迹规划和控制算法专家_XC",
+          "location": "Suzhou, cn",
+          "posted": "2026-12-30",
+          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169351788"
+        },
+        {
+          "title": "Senior Hardware Integration Engineer（OBC）资深硬件集成工程师（OBC）_EM",
+          "location": "Suzhou, cn",
+          "posted": "2026-12-30",
+          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169344525"
+        },
+        {
+          "title": "销售主管_EM_RBHP",
+          "location": "Chongqing, cn",
+          "posted": "2026-12-30",
+          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169344165"
+        },
+        {
+          "title": "Hardware Integration Engineer (OBC)车载电源硬件集成工程师_EM",
+          "location": "Suzhou, cn",
+          "posted": "2026-12-30",
+          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169341989"
+        },
+        {
+          "title": "自动驾驶纵向决策规划算法工程师_XC",
+          "location": "Shanghai, cn",
+          "posted": "2026-12-30",
+          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169337034"
+        },
+        {
+          "title": "客户项目经理（智驾/座舱)_XC",
+          "location": "Suzhou, cn",
+          "posted": "2026-12-30",
+          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169335614"
+        },
+        {
+          "title": "Enterprise Service Management Developer (AI Applications)_GS",
+          "location": "Suzhou, cn",
+          "posted": "2026-12-30",
+          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169327276"
+        },
+        {
+          "title": "工艺开发工程师（拧紧&焊接）_ME",
+          "location": "Suzhou, cn",
+          "posted": "2026-12-30",
+          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169323084"
+        },
+        {
+          "title": "Enterprise Service Management Developer (AI Applications)_GS",
+          "location": "Suzhou, cn",
+          "posted": "2026-12-30",
+          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169323627"
+        },
+        {
+          "title": "底盘制动系统机械设计专家_VM",
+          "location": "Suzhou, cn",
+          "posted": "2026-12-29",
+          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169233768"
+        },
+        {
+          "title": "信息安全开发工程师(SOC侧）_BCSC",
+          "location": "Wuxi, cn",
+          "posted": "2026-12-29",
+          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169225109"
+        },
+        {
+          "title": "机械设计工程师_ME",
+          "location": "Suzhou, cn",
+          "posted": "2026-12-29",
+          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169218029"
+        },
+        {
+          "title": "液压测试工程师_DCCB",
+          "location": "Beijing, cn",
+          "posted": "2026-12-29",
+          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169212319"
+        },
+        {
+          "title": "资深产品经理/Senior Product Manager_EM",
+          "location": "Shanghai, cn",
+          "posted": "2026-12-29",
+          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169208549"
+        },
+        {
+          "title": "销售控制专员_EM",
           "location": "Changsha, cn",
           "posted": "2026-12-29",
-          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169186879"
+          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169204930"
         },
         {
-          "title": "供应商质量工程师/PUQ Purchasing Quality_M",
-          "location": "Changsha, cn",
-          "posted": "2026-12-29",
-          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169186769"
-        },
-        {
-          "title": "[EPM] Automotive SiL/HiL Embedded C++ Engineer - IJR",
-          "location": "Ho Chi Minh city, vn",
-          "posted": "2026-12-29",
-          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169186649"
-        },
-        {
-          "title": "Research Scientist on Mechatronic System Dynamics机电系统动力学研发科学家_CR",
-          "location": "Shanghai, cn",
-          "posted": "2026-12-29",
-          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169186319"
-        },
-        {
-          "title": "Research Scientist on Electrical Machine电机开发研发科学家_CR",
-          "location": "Shanghai, cn",
-          "posted": "2026-12-29",
-          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169185429"
-        },
-        {
-          "title": "嵌入式测试开发工程师_BCSC",
-          "location": "Wuxi, cn",
-          "posted": "2026-12-29",
-          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169185299"
-        },
-        {
-          "title": "Commercial Buyer(Film Capacitor)_ M",
-          "location": "Shanghai, cn",
-          "posted": "2026-12-29",
-          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169185109"
-        },
-        {
-          "title": "Industrialization Project Manager/工业化项目经理_ M",
-          "location": "Shanghai, cn",
-          "posted": "2026-12-29",
-          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169184949"
-        },
-        {
-          "title": "CICT 集成开发工程师（ADAS ）_BCSC",
-          "location": "Wuxi, cn",
-          "posted": "2026-12-29",
-          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169184819"
-        },
-        {
-          "title": "嵌入式软件工程师（Boot&Security）_BCSC",
-          "location": "Wuxi, cn",
-          "posted": "2026-12-29",
-          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169184499"
-        },
-        {
-          "title": "价值流生产主管(储备)/Value Stream Operation Supervisor_PT",
-          "location": "Hangzhou, cn",
-          "posted": "2026-12-29",
-          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169184349"
-        },
-        {
-          "title": "资深马达质量工程师/Motor Quality Engineer_PT",
-          "location": "Hangzhou, cn",
-          "posted": "2026-12-29",
-          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169184149"
-        },
-        {
-          "title": "基础软件工程师（ADAS）_BCSC",
-          "location": "Wuxi, cn",
-          "posted": "2026-12-29",
-          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169184029"
-        },
-        {
-          "title": "辅助驾驶变道决策算法工程师_XC",
-          "location": "Shanghai, cn",
-          "posted": "2026-12-29",
-          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169183998"
-        },
-        {
-          "title": "设备维护工程师（电气/自动化方向）/Junior Maintenance Engineer_PT",
-          "location": "Hangzhou, cn",
-          "posted": "2026-12-29",
-          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169183594"
-        },
-        {
-          "title": "电动压缩机机械设计师（上海）/Mechanical Design Engineer_PS-TS",
-          "location": "Shanghai, cn",
-          "posted": "2026-12-29",
-          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169183859"
-        },
-        {
-          "title": "Cost Engineer_HC",
-          "location": "Wuxi, cn",
-          "posted": "2026-12-28",
-          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169120349"
-        },
-        {
-          "title": "(Senior) Inverter Hardware Engineer_HC",
-          "location": "Wuxi, cn",
-          "posted": "2026-12-28",
-          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169118889"
-        },
-        {
-          "title": "Purchasing Assistant and Analyst_HC",
-          "location": "Shanghai, cn",
-          "posted": "2026-12-28",
-          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169118099"
-        },
-        {
-          "title": "Motor Product Manager – Humanoid Robot_RBCN",
-          "location": "Shanghai, cn",
-          "posted": "2026-12-28",
-          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169117749"
-        },
-        {
-          "title": "Project Manager_ HC",
-          "location": "Shanghai, cn",
-          "posted": "2026-12-28",
-          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169116915"
-        },
-        {
-          "title": "Negotiation Expert_GS",
-          "location": "Shanghai, cn",
-          "posted": "2026-12-28",
-          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169115709"
-        },
-        {
-          "title": "机加工及机械件成本工程师_PS",
-          "location": "Shanghai, cn",
-          "posted": "2026-12-28",
-          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169115249"
-        },
-        {
-          "title": "ECU标定工程师_PS",
-          "location": "Shanghai, cn",
-          "posted": "2026-12-28",
-          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169114789"
-        },
-        {
-          "title": "Quality Manager_HC XPP",
-          "location": "Shanghai, cn",
-          "posted": "2026-12-28",
-          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169114279"
-        },
-        {
-          "title": "Senior Project Purchasing Engineer(PUE)-PCBA_HC",
-          "location": "Wuxi, cn",
-          "posted": "2026-12-28",
-          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169113719"
-        },
-        {
-          "title": "Senior Project Purchasing Engineer (PUE)-PCBA_HC",
-          "location": "Shanghai, cn",
-          "posted": "2026-12-28",
-          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169113149"
-        },
-        {
-          "title": "轻商空调产品亚太区项目经理_HC",
-          "location": "Shanghai, cn",
-          "posted": "2026-12-28",
-          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169110839"
-        },
-        {
-          "title": "嵌入式电子应用工程师_PT",
-          "location": "Hangzhou, cn",
-          "posted": "2026-12-28",
-          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169110309"
-        },
-        {
-          "title": "Strategic Talent Attraction Expert_M",
+          "title": "Senior EMC Hardware Engineer（OBC & DC/DC）资深EMC工程师_EM",
           "location": "Suzhou, cn",
-          "posted": "2026-12-28",
-          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169110269"
+          "posted": "2026-12-29",
+          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169205744"
         },
         {
-          "title": "(Sr.) HR Business Partner_RBCN",
-          "location": "Shanghai, cn",
-          "posted": "2026-12-28",
-          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169109211"
+          "title": "连接工艺工程师/Process Engineer (Joining Technologies System Integration)_EM",
+          "location": "Taicang, cn",
+          "posted": "2026-12-29",
+          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169205869"
         },
         {
-          "title": "AI学习与组织能力顾问_RBCN",
+          "title": "EMC Engineer (Power Electronics)EMC工程师（电力电子）_EM",
           "location": "Suzhou, cn",
-          "posted": "2026-12-28",
-          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169107672"
+          "posted": "2026-12-29",
+          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169205619"
         },
         {
-          "title": "Internal Auditor - Supply Chain_C",
-          "location": "Shanghai, cn",
-          "posted": "2026-12-28",
-          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169107909"
-        },
-        {
-          "title": "Light Commercial Product Manager_HC",
+          "title": "软件系统工程师_PS_RBCD",
           "location": "Wuxi, cn",
-          "posted": "2026-12-28",
-          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169106900"
+          "posted": "2026-12-29",
+          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169203579"
         },
         {
-          "title": "Manufacturing Process and Digitalization & Manufacturing Technology_HC",
-          "location": "Shanghai, cn",
-          "posted": "2026-12-28",
-          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169106734"
+          "title": "转子工艺专家/Process Chain Expert(Rotor)_EM",
+          "location": "Taicang, cn",
+          "posted": "2026-12-29",
+          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169202939"
         },
         {
-          "title": "Control Engineering Leader_HC",
+          "title": "功能开发工程师_PS_RBCD",
           "location": "Wuxi, cn",
-          "posted": "2026-12-28",
-          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169105709"
+          "posted": "2026-12-29",
+          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169202889"
         },
         {
-          "title": "Key Account Manager(SAIC)_SOE",
+          "title": "Global Category Buyer (Casting)_ M",
           "location": "Shanghai, cn",
-          "posted": "2026-12-28",
-          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169105129"
+          "posted": "2026-12-29",
+          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169202619"
         },
         {
-          "title": "Regional Electrical Safety Expert/Manager (EHS direction)_HC",
-          "location": "Shanghai, cn",
-          "posted": "2026-12-28",
-          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169104919"
-        },
-        {
-          "title": "电机控制算法工程师_VM",
+          "title": "Mechanical Design Engineer（OBC&DCDC）机械设计工程师（车载电源）_EM",
           "location": "Suzhou, cn",
-          "posted": "2026-12-28",
-          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169102948"
+          "posted": "2026-12-29",
+          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169201240"
+        },
+        {
+          "title": "电机绕线工艺工程师/Process Engineer–Discrete Wire Technology (DWT)_EM",
+          "location": "Taicang, cn",
+          "posted": "2026-12-29",
+          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169201320"
+        },
+        {
+          "title": "电驱研发质量专家/Engineering Product Quality for Global eDrives and eAxles_EM",
+          "location": "Shanghai, cn",
+          "posted": "2026-12-29",
+          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169200619"
         }
       ]
     },
@@ -254,237 +254,255 @@
       "name": "英伟达 (NVIDIA)",
       "tag": "芯片 / AI",
       "career_home": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite",
-      "jobs": []
+      "jobs": [
+        {
+          "title": "Developer Technology Engineer – AI",
+          "location": "3 Locations",
+          "posted": "Posted 30+ Days Ago",
+          "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/Developer-Technology-Engineer---AI_JR2023452"
+        },
+        {
+          "title": "Product Manager - Open Models",
+          "location": "3 Locations",
+          "posted": "Posted 30+ Days Ago",
+          "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Beijing/Product-Manager---Open-Models_JR2023506"
+        },
+        {
+          "title": "Senior Networking Solutions Architect - Spectrum-X",
+          "location": "3 Locations",
+          "posted": "Posted 30+ Days Ago",
+          "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Beijing/Senior-Networking-Solutions-Architect---Spectrum-X_JR2025922"
+        },
+        {
+          "title": "CPU Performance Developer Technology Engineer",
+          "location": "3 Locations",
+          "posted": "Posted 30+ Days Ago",
+          "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/CPU-Performance-Developer-Technology-Engineer_JR2030220-1"
+        },
+        {
+          "title": "Senior Deep Learning Solution Architect",
+          "location": "2 Locations",
+          "posted": "Posted 27 Days Ago",
+          "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/Senior-Deep-Learning-Solution-Architect_JR2015694"
+        },
+        {
+          "title": "Solution Architect ISV - Robotics",
+          "location": "2 Locations",
+          "posted": "Posted 30+ Days Ago",
+          "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shenzhen/Solution-Architect-ISV---Robotics_JR2018789"
+        },
+        {
+          "title": "Deep Learning Senior Engineer, End-To-End Autonomous Driving",
+          "location": "2 Locations",
+          "posted": "Posted 30+ Days Ago",
+          "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/Deep-Learning-Senior-Engineer--End-To-End-Autonomous-Driving_JR2019758"
+        },
+        {
+          "title": "Solution Architect, Jetson Platform Edge Computing",
+          "location": "2 Locations",
+          "posted": "Posted 30+ Days Ago",
+          "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Beijing/Solution-Architect--Jetson-Platform-Edge-Computing_JR2019692"
+        },
+        {
+          "title": "Deep Learning Compiler CI and Infrastructure Engineer",
+          "location": "2 Locations",
+          "posted": "Posted 30+ Days Ago",
+          "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/Deep-Learning-Compiler-CI-Infrastructure-Engineer_JR2020326"
+        },
+        {
+          "title": "Senior Data Infrastructure Engineer, AI Performance",
+          "location": "2 Locations",
+          "posted": "Posted 30+ Days Ago",
+          "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/Senior-Data-Infrastructure-Engineer--AI-Performance_JR2022970"
+        },
+        {
+          "title": "Manager, Solutions Architecture - Data Processing",
+          "location": "2 Locations",
+          "posted": "Posted 30+ Days Ago",
+          "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/Manager--Solutions-Architecture---Data-Processing_JR2022811-1"
+        },
+        {
+          "title": "Senior Deep Learning Solution Architect",
+          "location": "2 Locations",
+          "posted": "Posted 30+ Days Ago",
+          "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Beijing/Senior-Deep-Learning-Solution-Architect_JR2024045"
+        },
+        {
+          "title": "Senior Solutions Architect, CSP System",
+          "location": "2 Locations",
+          "posted": "Posted 30+ Days Ago",
+          "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shenzhen/Senior-Solutions-Architect--CSP-System_JR2024125"
+        },
+        {
+          "title": "Solutions Architect - Financial Services",
+          "location": "2 Locations",
+          "posted": "Posted 30+ Days Ago",
+          "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Beijing/Solutions-Architect---Financial-Services_JR2024033"
+        },
+        {
+          "title": "Senior Software Engineer, Context Fusion and Multi-Vehicle Adaptation  - Autonomous Vehicles",
+          "location": "2 Locations",
+          "posted": "Posted 30+ Days Ago",
+          "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/Senior-Software-Engineer--Context-Fusion-and-Multi-Vehicle-Adaptation----Autonomous-Vehicles_JR2022050"
+        },
+        {
+          "title": "Senior System Software Engineer, Build and Test Infrastructure",
+          "location": "2 Locations",
+          "posted": "Posted 26 Days Ago",
+          "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shenzhen/Senior-System-Software-Engineer--Build-and-Test-Infrastructure_JR2030872"
+        },
+        {
+          "title": "Senior System Software Engineer, CPU",
+          "location": "2 Locations",
+          "posted": "Posted 26 Days Ago",
+          "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/Senior-System-Software-Engineer--CPU_JR2030951"
+        },
+        {
+          "title": "GPU Profiling Software Engineer",
+          "location": "China, Shanghai",
+          "posted": "Posted 30+ Days Ago",
+          "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/GPU-Profiling-Software-Engineer_JR2016747"
+        },
+        {
+          "title": "Operation Account Manager",
+          "location": "China, Shenzhen",
+          "posted": "Posted 30+ Days Ago",
+          "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shenzhen/Operation-Account-Manager_JR2018279"
+        },
+        {
+          "title": "Senior Product Engineer",
+          "location": "China, Shenzhen",
+          "posted": "Posted 30+ Days Ago",
+          "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shenzhen/Senior-Product-Engineer_JR2018278"
+        },
+        {
+          "title": "Global Supply Manager",
+          "location": "China, Shenzhen",
+          "posted": "Posted 30+ Days Ago",
+          "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shenzhen/Global-Supply-Manager_JR2020882"
+        },
+        {
+          "title": "System Co-Design Manager",
+          "location": "China, Shanghai",
+          "posted": "Posted 14 Days Ago",
+          "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/System-Co-Design-Manager_JR2020856"
+        },
+        {
+          "title": "Deep Learning Performance Architect",
+          "location": "China, Shanghai",
+          "posted": "Posted 30+ Days Ago",
+          "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/Deep-Learning-Performance-Architect_JR2021807"
+        },
+        {
+          "title": "Senior Firmware Engineer",
+          "location": "China, Beijing",
+          "posted": "Posted 30+ Days Ago",
+          "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Beijing/Senior-Firmware-Engineer_JR2021590"
+        },
+        {
+          "title": "Senior Signal Integrity and PCB Quality Engineer",
+          "location": "China, Shenzhen",
+          "posted": "Posted 30+ Days Ago",
+          "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shenzhen/Senior-Signal-Integrity-and-PCB-Quality-Engineer_JR2022495"
+        },
+        {
+          "title": "Operation Program Manager",
+          "location": "China, Shenzhen",
+          "posted": "Posted 30+ Days Ago",
+          "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shenzhen/Operation-Program-Manager_JR2022677-1"
+        },
+        {
+          "title": "Solution Architect - AI Labs",
+          "location": "China, Beijing",
+          "posted": "Posted 30+ Days Ago",
+          "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Beijing/Solution-Architect---AI-Labs_JR2024132"
+        },
+        {
+          "title": "Senior Solutions Architect, CSP System",
+          "location": "China, Shanghai",
+          "posted": "Posted 13 Days Ago",
+          "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/Senior-Solutions-Architect--CSP-System_JR2024128"
+        },
+        {
+          "title": "Senior Solution Architect - OEM",
+          "location": "China, Shenzhen",
+          "posted": "Posted 30+ Days Ago",
+          "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shenzhen/Senior-Solution-Architect---OEM_JR2024114"
+        },
+        {
+          "title": "Senior Software Test Developer, SDET - Robotics",
+          "location": "China, Shanghai",
+          "posted": "Posted 30+ Days Ago",
+          "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/Senior-Software-Test-Developer--SDET---Robotics_JR2024853"
+        },
+        {
+          "title": "Software Test Developer, SDET - Robotics",
+          "location": "China, Shanghai",
+          "posted": "Posted 30+ Days Ago",
+          "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/Software-Test-Developer--SDET---Robotics_JR2024862"
+        },
+        {
+          "title": "Senior AI Model Test Developer, SDET",
+          "location": "China, Shanghai",
+          "posted": "Posted 30+ Days Ago",
+          "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/Senior-AI-Model-Test-Developer--SDET_JR2025044"
+        },
+        {
+          "title": "Senior Design Verification Engineer - Hardware",
+          "location": "China, Shanghai",
+          "posted": "Posted 28 Days Ago",
+          "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/Senior-Design-Verification-Engineer---Hardware_JR2024382-1"
+        },
+        {
+          "title": "Manager, Silicon Circuit and Power Integrity - Silicon Co-Design Group",
+          "location": "China, Shanghai",
+          "posted": "Posted 30+ Days Ago",
+          "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/Manager--Silicon-Circuit-Co-Design---Silicon-Co-Design-Group_JR2026524"
+        },
+        {
+          "title": "Senior Circuit Characterization Engineer",
+          "location": "China, Shanghai",
+          "posted": "Posted 30+ Days Ago",
+          "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/Senior-Circuit-Characterization-Engineer_JR2026565"
+        },
+        {
+          "title": "Senior Software Engineer, Humanoid Robotics",
+          "location": "China, Shanghai",
+          "posted": "Posted 30+ Days Ago",
+          "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/Senior-Software-Engineer--Humanoid-Robotics_JR2026681-1"
+        },
+        {
+          "title": "Senior DFX Engineer",
+          "location": "China, Shanghai",
+          "posted": "Posted 30+ Days Ago",
+          "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/Senior-DFX-Engineer_JR2027607-1"
+        },
+        {
+          "title": "Senior AI Agent Test Development Engineer, SDET",
+          "location": "China, Shanghai",
+          "posted": "Posted 30+ Days Ago",
+          "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/Senior-AI-Agent-Test-Development-Engineer--SDET_JR2027810"
+        },
+        {
+          "title": "System Software Architect, AI Hardware and Software Performance",
+          "location": "China, Shanghai",
+          "posted": "Posted 30+ Days Ago",
+          "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shanghai/System-Software-Architect--AI-Hardware-and-Software-Performance_JR2027824"
+        },
+        {
+          "title": "Senior Hardware System Engineer",
+          "location": "China, Shenzhen",
+          "posted": "Posted 30+ Days Ago",
+          "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/China-Shenzhen/Senior-Hardware-System-Engineer_JR2027818"
+        }
+      ]
     },
     {
       "id": "intel",
       "name": "英特尔 (Intel)",
       "tag": "芯片 / 系统软件",
       "career_home": "https://intel.wd1.myworkdayjobs.com/External",
-      "jobs": [
-        {
-          "title": "Substrates Material Engineer",
-          "location": "Virtual China",
-          "posted": "Posted 24 Days Ago",
-          "url": "https://intel.wd1.myworkdayjobs.com/External/job/Virtual-China/Substrates-Material-Engineer_JR0288962"
-        },
-        {
-          "title": "Substrates Quality and Reliability Engineer",
-          "location": "Virtual China",
-          "posted": "Posted 21 Days Ago",
-          "url": "https://intel.wd1.myworkdayjobs.com/External/job/Virtual-China/Substrates-Quality-and-Reliability-Engineer_JR0289758"
-        },
-        {
-          "title": "Substrate Capacity Manager",
-          "location": "3 Locations",
-          "posted": "Posted 24 Days Ago",
-          "url": "https://intel.wd1.myworkdayjobs.com/External/job/PRC-Shanghai/Substrate-Capacity-Manager_JR0287757"
-        },
-        {
-          "title": "Environmental, Health and Safety Engineer",
-          "location": "2 Locations",
-          "posted": "Posted 24 Days Ago",
-          "url": "https://intel.wd1.myworkdayjobs.com/External/job/PRC-Beijing/Environmental--Health-and-Safety-Engineer_JR0288993"
-        },
-        {
-          "title": "AI intern",
-          "location": "PRC, Shenzhen",
-          "posted": "Posted 18 Days Ago",
-          "url": "https://intel.wd1.myworkdayjobs.com/External/job/PRC-Shenzhen/AI-intern_JR0289828"
-        },
-        {
-          "title": "Robotics Solution Manager",
-          "location": "3 Locations",
-          "posted": "Posted 24 Days Ago",
-          "url": "https://intel.wd1.myworkdayjobs.com/External/job/PRC-Shanghai/Robotics-Solution-Manager_JR0288057-1"
-        },
-        {
-          "title": "Robotics Solution Architect (Quadruped Robots)",
-          "location": "2 Locations",
-          "posted": "Posted 24 Days Ago",
-          "url": "https://intel.wd1.myworkdayjobs.com/External/job/PRC-Shanghai/Robotics-Solution-Architect--Quadruped-Robots-_JR0288982"
-        },
-        {
-          "title": "AI Software Engineer Intern",
-          "location": "PRC, Shanghai",
-          "posted": "Posted 6 Days Ago",
-          "url": "https://intel.wd1.myworkdayjobs.com/External/job/PRC-Shanghai/AI-Software-Engineer-Intern_JR0289837"
-        },
-        {
-          "title": "Physical AI Software Architect",
-          "location": "PRC, Shanghai",
-          "posted": "Posted 13 Days Ago",
-          "url": "https://intel.wd1.myworkdayjobs.com/External/job/PRC-Shanghai/Physical-AI-Software-Architect_JR0290051"
-        },
-        {
-          "title": "Power Optimization Engineer",
-          "location": "PRC, Shanghai",
-          "posted": "Posted 24 Days Ago",
-          "url": "https://intel.wd1.myworkdayjobs.com/External/job/PRC-Shanghai/Power-Optimization-Engineer_JR0289331"
-        },
-        {
-          "title": "Senior Physical AI Software Engineer",
-          "location": "PRC, Shanghai",
-          "posted": "Posted 13 Days Ago",
-          "url": "https://intel.wd1.myworkdayjobs.com/External/job/PRC-Shanghai/Senior-Physical-AI-Software-Engineer_JR0290050-1"
-        },
-        {
-          "title": "Physical AI Software Engineer",
-          "location": "PRC, Shanghai",
-          "posted": "Posted 13 Days Ago",
-          "url": "https://intel.wd1.myworkdayjobs.com/External/job/PRC-Shanghai/Physical-AI-Software-Engineer_JR0290045-1"
-        },
-        {
-          "title": "Physical AI Software Engineer",
-          "location": "PRC, Shanghai",
-          "posted": "Posted 13 Days Ago",
-          "url": "https://intel.wd1.myworkdayjobs.com/External/job/PRC-Shanghai/Physical-AI-Software-Engineer_JR0290049"
-        },
-        {
-          "title": "Senior Physical AI Software Engineer",
-          "location": "PRC, Shanghai",
-          "posted": "Posted 13 Days Ago",
-          "url": "https://intel.wd1.myworkdayjobs.com/External/job/PRC-Shanghai/Senior-Physical-AI-Software-Engineer_JR0290047"
-        },
-        {
-          "title": "Senior Physical AI Software Engineer",
-          "location": "PRC, Shanghai",
-          "posted": "Posted 13 Days Ago",
-          "url": "https://intel.wd1.myworkdayjobs.com/External/job/PRC-Shanghai/Senior-Physical-AI-Software-Engineer_JR0290048"
-        },
-        {
-          "title": "Senior Physical AI Software Engineer",
-          "location": "PRC, Shanghai",
-          "posted": "Posted 13 Days Ago",
-          "url": "https://intel.wd1.myworkdayjobs.com/External/job/PRC-Shanghai/Senior-Physical-AI-Software-Engineer_JR0290053"
-        },
-        {
-          "title": "Platform Power Thermal Performance Engineer",
-          "location": "PRC, Shanghai",
-          "posted": "Posted 24 Days Ago",
-          "url": "https://intel.wd1.myworkdayjobs.com/External/job/PRC-Shanghai/Platform-Power-Thermal-Performance-Engineer_JR0286409"
-        },
-        {
-          "title": "Audio System Software Engineer",
-          "location": "PRC, Shanghai",
-          "posted": "Posted 24 Days Ago",
-          "url": "https://intel.wd1.myworkdayjobs.com/External/job/PRC-Shanghai/Audio-System-Software-Engineer_JR0289349"
-        },
-        {
-          "title": "Platform Hardware Engineer",
-          "location": "PRC, Shanghai",
-          "posted": "Posted 24 Days Ago",
-          "url": "https://intel.wd1.myworkdayjobs.com/External/job/PRC-Shanghai/Platform-Hardware-Engineer_JR0289333"
-        },
-        {
-          "title": "System Debug Software Engineer",
-          "location": "PRC, Shanghai",
-          "posted": "Posted 24 Days Ago",
-          "url": "https://intel.wd1.myworkdayjobs.com/External/job/PRC-Shanghai/System-Debug-Software-Engineer_JR0289339"
-        },
-        {
-          "title": "Mechanical Engineer (Robotics)",
-          "location": "PRC, Shanghai",
-          "posted": "Posted 24 Days Ago",
-          "url": "https://intel.wd1.myworkdayjobs.com/External/job/PRC-Shanghai/Mechanical-Engineer--Robotics-_JR0289338"
-        },
-        {
-          "title": "Physical AI HW component Engineer",
-          "location": "PRC, Shanghai",
-          "posted": "Posted 24 Days Ago",
-          "url": "https://intel.wd1.myworkdayjobs.com/External/job/PRC-Shanghai/Physical-AI-HW-component-Engineer_JR0289791"
-        },
-        {
-          "title": "Physical AI Sensor HW design and Integration Engineer",
-          "location": "PRC, Shanghai",
-          "posted": "Posted 24 Days Ago",
-          "url": "https://intel.wd1.myworkdayjobs.com/External/job/PRC-Shanghai/Physical-AI-Sensor-HW-design-and-Integration-Engineer_JR0289790"
-        },
-        {
-          "title": "Physical AI/Robotics Mechanical Design Engineer",
-          "location": "PRC, Shanghai",
-          "posted": "Posted 24 Days Ago",
-          "url": "https://intel.wd1.myworkdayjobs.com/External/job/PRC-Shanghai/Physical-AI-Robotics-Mechanical-Design-Engineer_JR0289788"
-        },
-        {
-          "title": "Physical AI / Robotics Hardware Design Engineer",
-          "location": "PRC, Shanghai",
-          "posted": "Posted 24 Days Ago",
-          "url": "https://intel.wd1.myworkdayjobs.com/External/job/PRC-Shanghai/Physical-AI---Robotics-Hardware-Design-Engineer_JR0289762"
-        },
-        {
-          "title": "AI Box Software Engineer",
-          "location": "PRC, Shanghai",
-          "posted": "Posted 13 Days Ago",
-          "url": "https://intel.wd1.myworkdayjobs.com/External/job/PRC-Shanghai/AI-Box-Software-Engineer_JR0290135"
-        },
-        {
-          "title": "Sort Shop Floor Set up Planner",
-          "location": "PRC, Chengdu",
-          "posted": "Posted 10 Days Ago",
-          "url": "https://intel.wd1.myworkdayjobs.com/External/job/PRC-Chengdu/Sort-Shop-Floor-Set-up-Planner_JR0290171"
-        },
-        {
-          "title": "Mfg Operation Manager",
-          "location": "PRC, Chengdu",
-          "posted": "Posted 4 Days Ago",
-          "url": "https://intel.wd1.myworkdayjobs.com/External/job/PRC-Chengdu/Mfg-Operation-Manager_JR0290399"
-        },
-        {
-          "title": "Automation Operation Support Center Engineer",
-          "location": "Malaysia, Kulim",
-          "posted": "Posted 30+ Days Ago",
-          "url": "https://intel.wd1.myworkdayjobs.com/External/job/Malaysia-Kulim/Automation-Operation-Support-Center-Engineer_JR0289465"
-        },
-        {
-          "title": "Physical AI System Architect",
-          "location": "2 Locations",
-          "posted": "Posted 24 Days Ago",
-          "url": "https://intel.wd1.myworkdayjobs.com/External/job/PRC-Shanghai/Physical-AI-System-Architect_JR0289770"
-        },
-        {
-          "title": "Physical AI System Architect",
-          "location": "2 Locations",
-          "posted": "Posted 24 Days Ago",
-          "url": "https://intel.wd1.myworkdayjobs.com/External/job/Taiwan-Taipei/Physical-AI-System-Architect_JR0289387"
-        },
-        {
-          "title": "Physical AI HW component Engineer",
-          "location": "2 Locations",
-          "posted": "Posted 21 Days Ago",
-          "url": "https://intel.wd1.myworkdayjobs.com/External/job/Taiwan-Taipei/Physical-AI-HW-component-Engineer_JR0289773-1"
-        },
-        {
-          "title": "Physical AI Camera Vision Hardware Engineer",
-          "location": "2 Locations",
-          "posted": "Posted 20 Days Ago",
-          "url": "https://intel.wd1.myworkdayjobs.com/External/job/Taiwan-Taipei/Physical-AI-Camera-Vision-Hardware-Engineer_JR0289764"
-        },
-        {
-          "title": "Physical AI/Robotics Mechanical Design Engineer",
-          "location": "2 Locations",
-          "posted": "Posted 20 Days Ago",
-          "url": "https://intel.wd1.myworkdayjobs.com/External/job/Taiwan-Taipei/Physical-AI-Robotics-Mechanical-Design-Engineer_JR0289763"
-        },
-        {
-          "title": "Assembly Test Factory Planning Manager",
-          "location": "2 Locations",
-          "posted": "Posted 10 Days Ago",
-          "url": "https://intel.wd1.myworkdayjobs.com/External/job/Vietnam-Ho_Chi_Minh_City/Assembly-Test-Factory-Planning-Manager_JR0290207-1"
-        },
-        {
-          "title": "Senior Quality Engineer - Process Control (FMEA)",
-          "location": "3 Locations",
-          "posted": "Posted 5 Days Ago",
-          "url": "https://intel.wd1.myworkdayjobs.com/External/job/Vietnam-Ho_Chi_Minh_City/Senior-Quality-Engineer---Process-Control--FMEA-_JR0289586"
-        },
-        {
-          "title": "Senior Quality Engineer- NPI",
-          "location": "3 Locations",
-          "posted": "Posted 5 Days Ago",
-          "url": "https://intel.wd1.myworkdayjobs.com/External/job/Malaysia-Penang/Senior-Quality-Engineer--NPI_JR0289585-1"
-        }
-      ]
+      "jobs": []
     },
     {
       "id": "qualcomm",
@@ -498,14 +516,7 @@
       "name": "博通 (Broadcom)",
       "tag": "半导体 / 企业软件",
       "career_home": "https://broadcom.wd1.myworkdayjobs.com/External_Career",
-      "jobs": [
-        {
-          "title": "Software Applications Engineer",
-          "location": "2 Locations",
-          "posted": "Posted 30+ Days Ago",
-          "url": "https://broadcom.wd1.myworkdayjobs.com/External_Career/job/CHN-Beijing-InfoTech/Software-Applications-Engineer_R027826-1"
-        }
-      ]
+      "jobs": []
     },
     {
       "id": "microsoft",
@@ -520,6 +531,12 @@
       "tag": "云计算 / AI",
       "career_home": "https://www.amazon.jobs/en/locations/china",
       "jobs": [
+        {
+          "title": "质量工程实习生（供应商质量管理，深圳，2027实习）",
+          "location": "Shenzhen, CHN",
+          "posted": "December 29, 2026",
+          "url": "https://www.amazon.jobs/en/jobs/10638359/2027"
+        },
         {
           "title": "Ecommerce Operation Leader, APB Global Sourcing Business Management Service",
           "location": "Shenzhen, CHN",
@@ -753,12 +770,6 @@
           "location": "Shenzhen, CHN",
           "posted": "December  4, 2026",
           "url": "https://www.amazon.jobs/en/jobs/10620908/senior-seller-consultant-ssg-tsr-south"
-        },
-        {
-          "title": "Manufacturing Engineer, RIVR",
-          "location": "Shanghai, CHN",
-          "posted": "December  3, 2026",
-          "url": "https://www.amazon.jobs/en/jobs/10619807/manufacturing-engineer-rivr"
         }
       ]
     },
