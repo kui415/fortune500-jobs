@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31 12:07 (北京时间)",
+  "updated_at": "2027-01-01 12:26 (北京时间)",
   "companies": [
     {
       "id": "bosch",
@@ -7,6 +7,138 @@
       "tag": "工业自动化",
       "career_home": "https://jobs.smartrecruiters.com/BoschGroup?search=China",
       "jobs": [
+        {
+          "title": "包装工程师/Packaging Engineer_EM",
+          "location": "Changsha, cn",
+          "posted": "2026-12-31",
+          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169528029"
+        },
+        {
+          "title": "供应链设计工程师（计划方向）/Supply Chain Engineer Divisional Logistics (planning LOG)_EM",
+          "location": "Changsha, cn",
+          "posted": "2026-12-31",
+          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169521860"
+        },
+        {
+          "title": "供应链设计工程师（实物流方向）/Supply Chain Engineer Divisional Logistics_EM",
+          "location": "Changsha, cn",
+          "posted": "2026-12-31",
+          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169518719"
+        },
+        {
+          "title": "液压系统设计工程师_DCCC",
+          "location": "Changzhou, cn",
+          "posted": "2026-12-31",
+          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169504403"
+        },
+        {
+          "title": "项目经理_DCCC",
+          "location": "Changzhou, cn",
+          "posted": "2026-12-31",
+          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169502015"
+        },
+        {
+          "title": "供应商质量管理工程师_DCCC",
+          "location": "Changzhou, cn",
+          "posted": "2026-12-31",
+          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169502179"
+        },
+        {
+          "title": "样品车间机械技术员_DCCC",
+          "location": "Changzhou, cn",
+          "posted": "2026-12-31",
+          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169501489"
+        },
+        {
+          "title": "物料计划_DCCC",
+          "location": "Changzhou, cn",
+          "posted": "2026-12-31",
+          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169500169"
+        },
+        {
+          "title": "Senior Sales Controller_XC",
+          "location": "Suzhou, cn",
+          "posted": "2026-12-31",
+          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169499949"
+        },
+        {
+          "title": "报价成本核算_DCCC",
+          "location": "Changzhou, cn",
+          "posted": "2026-12-31",
+          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169499369"
+        },
+        {
+          "title": "生产运营管培生/Operation Engineer Trainee_EM",
+          "location": "Changsha, cn",
+          "posted": "2026-12-31",
+          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169498679"
+        },
+        {
+          "title": "电子设计工程师_DCCC",
+          "location": "Changzhou, cn",
+          "posted": "2026-12-31",
+          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169498449"
+        },
+        {
+          "title": "项目质量工程师 _ DCCC",
+          "location": "Changzhou, cn",
+          "posted": "2026-12-31",
+          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169497929"
+        },
+        {
+          "title": "机械设计工程师(液压）_DCCC",
+          "location": "Changzhou, cn",
+          "posted": "2026-12-31",
+          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169497539"
+        },
+        {
+          "title": "资深电机机械设计工程师/Senior Design Engineer_MA",
+          "location": "Changsha, cn",
+          "posted": "2026-12-31",
+          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169496229"
+        },
+        {
+          "title": "电机生产设备测试工程师/Testing Engineer_EM",
+          "location": "Changsha, cn",
+          "posted": "2026-12-31",
+          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169494879"
+        },
+        {
+          "title": "装配与工业化工程师 – 半导体子系统，原型到量产（f/m/div）_DCCS",
+          "location": "Shanghai, cn",
+          "posted": "2026-12-31",
+          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169494310"
+        },
+        {
+          "title": "高级机械设计工程师 – 半导体自动化子系统（f/m/div)_DCCS",
+          "location": "Shanghai, cn",
+          "posted": "2026-12-31",
+          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169494539"
+        },
+        {
+          "title": "电机机械设计工程师（标准设计平台）/Mechanical Design Engineer of EC Building Sets_EM",
+          "location": "Changsha, cn",
+          "posted": "2026-12-31",
+          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169492999"
+        },
+        {
+          "title": "JMP-Supply Chain Management/Logistics (GS) ",
+          "location": "Suzhou, cn",
+          "posted": "2026-12-31",
+          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169491729"
+        },
+        {
+          "title": "高级计划工程师/Senior Planning Engineer_EM",
+          "location": "Changsha, cn",
+          "posted": "2026-12-31",
+          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169491679"
+        },
+        {
+          "title": "JMP-Hardware Design Engineer (PS)",
+          "location": "Wuxi, cn",
+          "posted": "2026-12-31",
+          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169491639"
+        },
         {
           "title": "预防质量工程师/Preventive Quality Engineer_EM",
           "location": "Changsha, cn",
@@ -114,138 +246,6 @@
           "location": "Suzhou, cn",
           "posted": "2026-12-30",
           "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169367167"
-        },
-        {
-          "title": "驱制一体产品系统工程师_VM",
-          "location": "Suzhou, cn",
-          "posted": "2026-12-30",
-          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169364935"
-        },
-        {
-          "title": "QNX BSP开发工程师_XC",
-          "location": "Suzhou, cn",
-          "posted": "2026-12-30",
-          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169365028"
-        },
-        {
-          "title": "底盘制动系统机械设计专家_VM",
-          "location": "Suzhou, cn",
-          "posted": "2026-12-30",
-          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169363829"
-        },
-        {
-          "title": "电液工程师_DCCC",
-          "location": "Changzhou, cn",
-          "posted": "2026-12-30",
-          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169360049"
-        },
-        {
-          "title": "项目研发工程师_PT",
-          "location": "Hangzhou, cn",
-          "posted": "2026-12-30",
-          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169358629"
-        },
-        {
-          "title": "决策规划算法专家_XC",
-          "location": "Suzhou, cn",
-          "posted": "2026-12-30",
-          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169358298"
-        },
-        {
-          "title": "热管理集成模块设计师/Thermal Design Engineer_PS-TS",
-          "location": "Changsha, cn",
-          "posted": "2026-12-30",
-          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169357869"
-        },
-        {
-          "title": "大客户销售代表_PT",
-          "location": "Xian, cn",
-          "posted": "2026-12-30",
-          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169355599"
-        },
-        {
-          "title": "大客户销售代表_PT",
-          "location": "Changsha, cn",
-          "posted": "2026-12-30",
-          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169355509"
-        },
-        {
-          "title": "大客户销售代表_PT",
-          "location": "Wuhan, cn",
-          "posted": "2026-12-30",
-          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169355439"
-        },
-        {
-          "title": "央国企大用户销售代表 Key User Sales Rep (SOE)_PT/SCN-KU1",
-          "location": "Hangzhou, cn",
-          "posted": "2026-12-30",
-          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169355349"
-        },
-        {
-          "title": "认证工程师_PT",
-          "location": "Hangzhou, cn",
-          "posted": "2026-12-30",
-          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169355299"
-        },
-        {
-          "title": "Product Manager_PT",
-          "location": "Shanghai, cn",
-          "posted": "2026-12-30",
-          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169355159"
-        },
-        {
-          "title": "UX/User Researcher_PT",
-          "location": "Shanghai, cn",
-          "posted": "2026-12-30",
-          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169355079"
-        },
-        {
-          "title": "产品研发工程师_PT",
-          "location": "Hangzhou, cn",
-          "posted": "2026-12-30",
-          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169354839"
-        },
-        {
-          "title": "嵌入式软件工程师_PT",
-          "location": "Hangzhou, cn",
-          "posted": "2026-12-30",
-          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169354739"
-        },
-        {
-          "title": "项目采购工程师（电机零部件）/Purchasing Project Engineer_M",
-          "location": "Changsha, cn",
-          "posted": "2026-12-30",
-          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169354229"
-        },
-        {
-          "title": "Logistics Planner_HC",
-          "location": "Wuhu, cn",
-          "posted": "2026-12-30",
-          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169353909"
-        },
-        {
-          "title": "Project Manager（OBC&DCDC）项目经理（OBC&DCDC）_EM",
-          "location": "Shanghai, cn",
-          "posted": "2026-12-30",
-          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169353829"
-        },
-        {
-          "title": "嵌入式电子工程师_PT",
-          "location": "Hangzhou, cn",
-          "posted": "2026-12-30",
-          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169353749"
-        },
-        {
-          "title": "自动化工程师_PT",
-          "location": "Hangzhou, cn",
-          "posted": "2026-12-30",
-          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169353579"
-        },
-        {
-          "title": "Lead Engineer – Engineering Process, Methods & Toolchain配置管理工程师_EM",
-          "location": "Shanghai, cn",
-          "posted": "2026-12-30",
-          "url": "https://jobs.smartrecruiters.com/BoschGroup/744000169353249"
         }
       ]
     },
@@ -275,7 +275,14 @@
       "name": "博通 (Broadcom)",
       "tag": "半导体 / 企业软件",
       "career_home": "https://broadcom.wd1.myworkdayjobs.com/External_Career",
-      "jobs": []
+      "jobs": [
+        {
+          "title": "Software Applications Engineer",
+          "location": "2 Locations",
+          "posted": "Posted 30+ Days Ago",
+          "url": "https://broadcom.wd1.myworkdayjobs.com/External_Career/job/CHN-Beijing-InfoTech/Software-Applications-Engineer_R027826-1"
+        }
+      ]
     },
     {
       "id": "microsoft",
@@ -290,6 +297,18 @@
       "tag": "云计算 / AI",
       "career_home": "https://www.amazon.jobs/en/locations/china",
       "jobs": [
+        {
+          "title": "Silicon & Systems Engineer",
+          "location": "Shanghai, CHN",
+          "posted": "December 31, 2026",
+          "url": "https://www.amazon.jobs/en/jobs/10639869/silicon-systems-engineer"
+        },
+        {
+          "title": "Senior Account Rep, CN MCCF DSR and Account management team",
+          "location": "Shenzhen, CHN",
+          "posted": "December 31, 2026",
+          "url": "https://www.amazon.jobs/en/jobs/10640180/senior-account-rep-cn-mccf-dsr-and-account-management-team"
+        },
         {
           "title": "供应商质量管理实习生（深圳，2027实习）",
           "location": "Shenzhen, CHN",
@@ -309,6 +328,24 @@
           "url": "https://www.amazon.jobs/en/jobs/10637618/2027"
         },
         {
+          "title": "ACT Ops Associate, GM Field",
+          "location": "Chengdu, CHN",
+          "posted": "December 31, 2026",
+          "url": "https://www.amazon.jobs/en/jobs/10640130/act-ops-associate-gm-field"
+        },
+        {
+          "title": "ACT Ops Associate, GM Field",
+          "location": "Chengdu, CHN",
+          "posted": "December 31, 2026",
+          "url": "https://www.amazon.jobs/en/jobs/10640131/act-ops-associate-gm-field"
+        },
+        {
+          "title": "ACT Ops Associate, GM Field",
+          "location": "Chengdu, CHN",
+          "posted": "December 31, 2026",
+          "url": "https://www.amazon.jobs/en/jobs/10640132/act-ops-associate-gm-field"
+        },
+        {
           "title": "商业分析实习生（供应链团队，深圳，2027实习）",
           "location": "Shenzhen, CHN",
           "posted": "December 24, 2026",
@@ -319,6 +356,12 @@
           "location": "Shanghai, CHN",
           "posted": "December 25, 2026",
           "url": "https://www.amazon.jobs/en/jobs/10637619/marketing-manager-seller-activation-growth-central-marketing-for-rest-of-asia"
+        },
+        {
+          "title": "ACT Ops Associate, GM Field",
+          "location": "Chengdu, CHN",
+          "posted": "December 31, 2026",
+          "url": "https://www.amazon.jobs/en/jobs/10640129/act-ops-associate-gm-field"
         },
         {
           "title": "Software Dev Engineer Intern - Devices Team Shenzhen, Failure Analysis Team",
@@ -435,6 +478,12 @@
           "url": "https://www.amazon.jobs/en/jobs/10634013/program-manager-mcf-seller-assist-specialist-amazon-multi-channel-commerce-fulfillment-mccf"
         },
         {
+          "title": "Transportation Specialist - Transportation, NOC Outbound",
+          "location": "Dalian, CHN",
+          "posted": "December 31, 2026",
+          "url": "https://www.amazon.jobs/en/jobs/10639941/transportation-specialist-transportation-noc-outbound"
+        },
+        {
           "title": "Program Manager, Global Logistics",
           "location": "Chengdu, CHN",
           "posted": "December 23, 2026",
@@ -459,6 +508,12 @@
           "url": "https://www.amazon.jobs/en/jobs/10636269/principal-product-manager"
         },
         {
+          "title": "Transportation Specialist - Transportation, NOC Outbound",
+          "location": "Dalian, CHN",
+          "posted": "December 31, 2026",
+          "url": "https://www.amazon.jobs/en/jobs/10639926/transportation-specialist-transportation-noc-outbound"
+        },
+        {
           "title": "Software Development Engineer Intern - 2027, Shenzhen",
           "location": "Shenzhen, CHN",
           "posted": "December  7, 2026",
@@ -481,54 +536,6 @@
           "location": "Shanghai, CHN",
           "posted": "December 21, 2026",
           "url": "https://www.amazon.jobs/en/jobs/10634106/sr-customer-success-manager-bd-mkt"
-        },
-        {
-          "title": "Senior Product Manager - AI, WWGS EM Central Ops",
-          "location": "Shanghai, CHN",
-          "posted": "December  7, 2026",
-          "url": "https://www.amazon.jobs/en/jobs/10621703/senior-product-manager-ai-wwgs-em-central-ops"
-        },
-        {
-          "title": "Solutions Architect, Early Career – [2026-2027], Beijing",
-          "location": "Beijing, CHN",
-          "posted": "December  4, 2026",
-          "url": "https://www.amazon.jobs/en/jobs/10620790/solutions-architect-early-career-2026-2027-beijing"
-        },
-        {
-          "title": "Seller Operations Specialist",
-          "location": "Chengdu, CHN",
-          "posted": "December 18, 2026",
-          "url": "https://www.amazon.jobs/en/jobs/10633126/seller-operations-specialist"
-        },
-        {
-          "title": "Supply Chain & Mfg TPM, RIVR",
-          "location": "Shanghai, CHN",
-          "posted": "December  4, 2026",
-          "url": "https://www.amazon.jobs/en/jobs/10620748/supply-chain-mfg-tpm-rivr"
-        },
-        {
-          "title": "Hardware integration Engineer, RIVR",
-          "location": "Shanghai, CHN",
-          "posted": "December  3, 2026",
-          "url": "https://www.amazon.jobs/en/jobs/10619897/hardware-integration-engineer-rivr"
-        },
-        {
-          "title": "Sr Supplier Quality Manager, RIVR",
-          "location": "Shanghai, CHN",
-          "posted": "December  3, 2026",
-          "url": "https://www.amazon.jobs/en/jobs/10619832/sr-supplier-quality-manager-rivr"
-        },
-        {
-          "title": "Senior Seller Consultant, SSG TSR South",
-          "location": "Shenzhen, CHN",
-          "posted": "December  4, 2026",
-          "url": "https://www.amazon.jobs/en/jobs/10620908/senior-seller-consultant-ssg-tsr-south"
-        },
-        {
-          "title": "Manufacturing Engineer, RIVR",
-          "location": "Shanghai, CHN",
-          "posted": "December  3, 2026",
-          "url": "https://www.amazon.jobs/en/jobs/10619807/manufacturing-engineer-rivr"
         }
       ]
     },
