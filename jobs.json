@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 12:26 (北京时间)",
+  "updated_at": "2027-01-02 11:55 (北京时间)",
   "companies": [
     {
       "id": "bosch",
@@ -275,14 +275,7 @@
       "name": "博通 (Broadcom)",
       "tag": "半导体 / 企业软件",
       "career_home": "https://broadcom.wd1.myworkdayjobs.com/External_Career",
-      "jobs": [
-        {
-          "title": "Software Applications Engineer",
-          "location": "2 Locations",
-          "posted": "Posted 30+ Days Ago",
-          "url": "https://broadcom.wd1.myworkdayjobs.com/External_Career/job/CHN-Beijing-InfoTech/Software-Applications-Engineer_R027826-1"
-        }
-      ]
+      "jobs": []
     },
     {
       "id": "microsoft",
